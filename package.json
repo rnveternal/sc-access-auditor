@@ -1,0 +1,34 @@
+{
+  "name": "sc-access-auditor",
+  "version": "0.1.0",
+  "description": "Open-source access-control & admin-key risk auditor for smart contracts. Checks ownership pattern, multisig setup, timelock presence, and dangerous admin functions.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "sc-audit": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "smart-contract",
+    "security",
+    "audit",
+    "access-control",
+    "multisig",
+    "web3",
+    "defi",
+    "solidity"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
